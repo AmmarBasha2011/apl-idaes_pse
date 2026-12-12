@@ -1,0 +1,20 @@
+{
+  "name": "idaes_pse",
+  "package": "idaes-pse",
+  "version": "1.0.0",
+  "title": "مكتبة idaes_pse للغة APL",
+  "description": "مكتبة idaes_pse للغة APL. كلمات عربية للغة APL تلف حزمة idaes.",
+  "entry": "idaes_pse_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "idaes-pse"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "idaes_pse"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-idaes_pse"
+}
