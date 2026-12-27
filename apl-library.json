@@ -3,7 +3,7 @@
   "package": "idaes-pse",
   "version": "1.0.0",
   "title": "مكتبة idaes للغة APL",
-  "description": "مكتبة idaes للغة APL. كلمات عربية للغة APL تلف حزمة idaes.",
+  "description": "مكتبة idaes للغة APL. كلمات عربية للغة APL تلف حزمة idaes. idaes-pse (~) is ours, not upstream's: the row installed nothing and its module comes from this distribution.",
   "entry": "idaes_pse_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
